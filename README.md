@@ -402,3 +402,10 @@ MCP clients retain their original endpoint and authorization; see
 The project starts with no assigned members. Staff permission decisions come from Roles, are signature-checked, expire after five seconds, and fail closed. Activating the project requires root Safe approval; the site cannot self-enroll or assign members. Existing native reviewer credentials and gameplay authority are unchanged.
 
 Server-only configuration: `BITTREES_ADMIN_SSO_CLIENT_SECRET`, `ROLES_ECOSYSTEM_REQUEST_PRIVATE_KEY`, and `ROLES_ECOSYSTEM_DECISION_PUBLIC_KEY`. The corresponding exact-origin SSO client and request public key must be registered in Roles. Never expose these credentials in browser bundles.
+
+## External work-item intake
+
+The [Work Item Contract v1 dry-run planner](docs/work-intake.md) maps public Agent
+tasks using reviewed, expiring CRM destination mappings. Its signed-event receiver
+is a local fixture only; neither component delivers events, writes CRM or grants
+authority. Run `npm run test:work-intake` for the focused acceptance suite.
